@@ -51,7 +51,8 @@ requirements:
     - packaging >=22.0
     - pathspec
     - pip-requirements-parser >=31.2.0
-    - prometheus-client >=0.10.0
+    # prometheus_client is conda-forge package name for prometheus-client pip package
+    - prometheus_client >=0.10.0
     - psutil
     - pydantic <3
     - python-dateutil
